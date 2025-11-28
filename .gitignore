@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files
+data/processed/
+# Keep raw CSV
+!data/raw/*.csv
+
+# Figures / plots
+figures/
+
+# Models
+models/
+
+# IDEs
+.vscode/
+.idea/
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# Cache
+*.pickle
+*.joblib
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
